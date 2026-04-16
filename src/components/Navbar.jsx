@@ -1,10 +1,11 @@
 import { Link, NavLink } from "react-router-dom";
+import logo from "../assets/images/logo.png";
 
 function Navbar() {
   return (
     <nav className="site-nav">
       <Link to="/" className="logo">
-        Munamii Cakery
+        <img src={logo} alt="Munamii Cakery logo" className="logo-image" />
       </Link>
 
       <div className="nav-links">

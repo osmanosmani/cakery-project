@@ -5,20 +5,14 @@ function Footer() {
 
       <div className="footer-links">
         <a
-          href="https://www.instagram.com/munamii.cakery/"
+          href="https://munamiicakery.ecwid.com/"
           target="_blank"
           rel="noreferrer"
         >
-          Instagram
+          Website
         </a>
-        <a
-          href="https://www.facebook.com/munamiicupcakes/"
-          target="_blank"
-          rel="noreferrer"
-        >
-          Facebook
-        </a>
-        <a href="mailto:hello@munamiicakery.com">Email Us</a>
+        <a href="mailto:infomunamii@gmail.com">Email Us</a>
+        <a href="tel:+593985750248">Call Us</a>
       </div>
     </footer>
   );

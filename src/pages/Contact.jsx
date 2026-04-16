@@ -30,14 +30,30 @@ function Contact() {
     <main className="contact-page">
       <section className="contact-section">
         <h1>Contact Us</h1>
-        <p>
-          We would love to help you with your cupcake and cake orders.
-        </p>
+        <p>We would love to help you with your cupcake and cake orders.</p>
 
         <div className="contact-info">
           <div className="contact-card">
+            <h3>Mobile</h3>
+            <p>+593 98 575 0248</p>
+          </div>
+
+          <div className="contact-card">
             <h3>Email</h3>
-            <p>hello@munamiicakery.com</p>
+            <p>infomunamii@gmail.com</p>
+          </div>
+
+          <div className="contact-card">
+            <h3>Website</h3>
+            <p>
+              <a
+                href="https://munamiicakery.ecwid.com/"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Visit Our Shop
+              </a>
+            </p>
           </div>
 
           <div className="contact-card">

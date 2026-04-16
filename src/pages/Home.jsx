@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import ProductCard from "../components/ProductCard";
 import { cupcakes } from "../data/products";
 import heroCake from "../assets/images/hero-cake.jpg";
+import homeAbout from "../assets/images/home-about.jpg";
 
 function Home() {
   const featuredCupcakes = cupcakes.slice(0, 4);
@@ -51,9 +52,7 @@ function Home() {
 
          <section className="home-about-preview">
         <div className="home-about-image">
-          <div className="placeholder-box">
-            <p>About image will be added later</p>
-          </div>
+          <img src={homeAbout} alt="Munamii Cakery cupcakes and cakes" />
         </div>
 
         <div className="home-about-text">
